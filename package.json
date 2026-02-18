@@ -1,13 +1,22 @@
 {
-	"name": "spotify-clone",
+	"name": "groovy",
 	"version": "1.0.0",
 	"description": "",
+	"keywords": [],
+	"homepage": "https://github.com/burakorkmez/realtime-spotify-clone#readme",
+	"bugs": {
+		"url": "https://github.com/burakorkmez/realtime-spotify-clone/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/burakorkmez/realtime-spotify-clone.git"
+	},
+	"license": "ISC",
+	"author": "Rajesh Kumar Singh",
+	"type": "commonjs",
 	"main": "index.js",
 	"scripts": {
 		"build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
 		"start": "npm start --prefix backend"
-	},
-	"keywords": [],
-	"author": "",
-	"license": "ISC"
+	}
 }
